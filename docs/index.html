@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rupee Bill Splitter — Level 5</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <div class="top">
+        <span class="eyebrow">Level 05 · /docs Live Site</span>
+        <button type="button" id="theme-btn" class="theme-btn">Dark</button>
+      </div>
+      <h1>Rupee Bill Splitter</h1>
+      <label>Total Bill (₹)<input type="number" id="bill" value="1450" min="0" /></label>
+      <label>People<input type="number" id="people" value="4" min="1" /></label>
+      <label>Tip (%)<input type="number" id="tip" value="5" min="0" max="50" /></label>
+      <div class="result">
+        <span>Each person pays</span>
+        <strong id="per-person">₹380.63</strong>
+      </div>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
